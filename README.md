@@ -55,7 +55,7 @@ The dataset contains:
 ---
 
 ## Tableau Public Link
-https://public.tableau.com/app/profile/sai.vyshnavi2383/viz/SalesCustomerDashboards_17795845138840/SalesDashboard?publish=yes
+[View Interactive Dashboard](https://public.tableau.com/app/profile/sai.vyshnavi2383/viz/SalesCustomerDashboards_17795845138840/SalesDashboard?publish=yes)
 
 ---
 
